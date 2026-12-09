@@ -1,0 +1,28 @@
+# CODEOWNERS
+
+# Global owners
+* @RasimAghayev
+
+# Modules
+modules/ @RasimAghayev
+
+# Environments
+environments/ @RasimAghayev
+
+# Terragrunt
+terragrunt/ @RasimAghayev
+
+# Policies
+policies/ @RasimAghayev
+
+# Documentation
+README.md @RasimAghayev
+CHANGELOG.md @RasimAghayev
+CONTRIBUTING.md @RasimAghayev
+
+# CI/CD
+.github/workflows/ @RasimAghayev
+.gitlab-ci.yml @RasimAghayev
+
+# Security
+SECURITY.md @RasimAghayev
